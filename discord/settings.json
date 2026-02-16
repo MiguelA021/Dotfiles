@@ -1,0 +1,13 @@
+{
+  "offloadAdmControls": true,
+  "chromiumSwitches": {},
+  "IS_MAXIMIZED": false,
+  "IS_MINIMIZED": false,
+  "WINDOW_BOUNDS": {
+    "x": 6,
+    "y": 35,
+    "width": 1908,
+    "height": 1039
+  },
+  "BACKGROUND_COLOR": "#121214"
+}

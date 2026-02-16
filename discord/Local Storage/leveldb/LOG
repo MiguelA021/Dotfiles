@@ -1,0 +1,6 @@
+2026/02/16-12:24:14.857 4614 Reusing MANIFEST /home/miguelito/.config/discord/Local Storage/leveldb/MANIFEST-000001
+2026/02/16-12:24:14.868 4614 Recovering log #30
+2026/02/16-12:24:14.869 4614 Reusing old log /home/miguelito/.config/discord/Local Storage/leveldb/000030.log 
+2026/02/16-12:35:28.909 4615 Level-0 table #34: started
+2026/02/16-12:35:28.951 4615 Level-0 table #34: 4381941 bytes OK
+2026/02/16-12:35:28.952 4615 Delete type=0 #30

@@ -1,0 +1,159 @@
+2026-02-05 19:37:00 Loading main app package /usr/lib/obsidian/obsidian.asar
+2026-02-05 19:37:00 Checking for update using Github
+2026-02-05 19:37:01 Success.
+2026-02-05 19:37:01 Latest version is 1.11.7
+2026-02-05 19:37:01 Downloading update from https://github.com/obsidianmd/obsidian-releases/releases/download/v1.11.7/obsidian-1.11.7.asar.gz
+2026-02-05 19:37:04 Verifying hash & signature. Size= 8773752
+2026-02-05 19:37:04 Saving file
+2026-02-05 19:37:04 Update complete.
+2026-02-06 07:55:42 Loading updated app package /home/miguelito/.config/obsidian/obsidian-1.11.7.asar
+2026-02-06 07:55:42 Checking for update using Github
+2026-02-06 07:55:42 Success.
+2026-02-06 07:55:42 Latest version is 1.11.7
+2026-02-06 07:55:42 App is up to date.
+2026-02-06 08:39:36 Loading updated app package /home/miguelito/.config/obsidian/obsidian-1.11.7.asar
+2026-02-06 08:39:36 Checking for update using Github
+2026-02-06 08:39:36 Failed to check for update using Github (net::ERR_INTERNET_DISCONNECTED)
+2026-02-06 08:39:36 Checking for update using obsidian.md
+2026-02-06 08:39:36 Failed to check for update using obsidian.md (net::ERR_INTERNET_DISCONNECTED)
+2026-02-06 08:46:04 Loading updated app package /home/miguelito/.config/obsidian/obsidian-1.11.7.asar
+2026-02-06 08:46:21 Loading updated app package /home/miguelito/.config/obsidian/obsidian-1.11.7.asar
+2026-02-06 08:46:25 Checking for update using Github
+2026-02-06 08:46:25 Success.
+2026-02-06 08:46:25 Latest version is 1.11.7
+2026-02-06 08:46:25 App is up to date.
+2026-02-06 09:05:41 Loading updated app package /home/miguelito/.config/obsidian/obsidian-1.11.7.asar
+2026-02-06 09:05:41 Checking for update using Github
+2026-02-06 09:05:42 Success.
+2026-02-06 09:05:42 Latest version is 1.11.7
+2026-02-06 09:05:42 App is up to date.
+2026-02-06 09:40:48 Loading updated app package /home/miguelito/.config/obsidian/obsidian-1.11.7.asar
+2026-02-06 09:40:48 Checking for update using Github
+2026-02-06 09:40:48 Success.
+2026-02-06 09:40:48 Latest version is 1.11.7
+2026-02-06 09:40:48 App is up to date.
+2026-02-06 09:41:08 Loading updated app package /home/miguelito/.config/obsidian/obsidian-1.11.7.asar
+2026-02-06 09:41:08 Checking for update using Github
+2026-02-06 09:41:08 Success.
+2026-02-06 09:41:08 Latest version is 1.11.7
+2026-02-06 09:41:08 App is up to date.
+2026-02-06 10:13:12 Loading updated app package /home/miguelito/.config/obsidian/obsidian-1.11.7.asar
+2026-02-06 10:13:12 Checking for update using Github
+2026-02-06 10:13:13 Success.
+2026-02-06 10:13:13 Latest version is 1.11.7
+2026-02-06 10:13:13 App is up to date.
+2026-02-06 10:33:32 Loading updated app package /home/miguelito/.config/obsidian/obsidian-1.11.7.asar
+2026-02-06 10:33:32 Checking for update using Github
+2026-02-06 10:33:33 Success.
+2026-02-06 10:33:33 Latest version is 1.11.7
+2026-02-06 10:33:33 App is up to date.
+2026-02-06 10:33:44 Loading updated app package /home/miguelito/.config/obsidian/obsidian-1.11.7.asar
+2026-02-06 10:33:44 Checking for update using Github
+2026-02-06 10:33:44 Success.
+2026-02-06 10:33:44 Latest version is 1.11.7
+2026-02-06 10:33:44 App is up to date.
+2026-02-06 11:23:41 Loading updated app package /home/miguelito/.config/obsidian/obsidian-1.11.7.asar
+2026-02-06 11:23:41 Checking for update using Github
+2026-02-06 11:23:41 Success.
+2026-02-06 11:23:41 Latest version is 1.11.7
+2026-02-06 11:23:41 App is up to date.
+2026-02-06 11:28:54 Loading updated app package /home/miguelito/.config/obsidian/obsidian-1.11.7.asar
+2026-02-06 11:28:54 Checking for update using Github
+2026-02-06 11:28:54 Success.
+2026-02-06 11:28:54 Latest version is 1.11.7
+2026-02-06 11:28:54 App is up to date.
+2026-02-06 12:20:12 Loading updated app package /home/miguelito/.config/obsidian/obsidian-1.11.7.asar
+2026-02-06 12:20:12 Checking for update using Github
+2026-02-06 12:20:12 Success.
+2026-02-06 12:20:12 Latest version is 1.11.7
+2026-02-06 12:20:12 App is up to date.
+2026-02-06 14:42:34 Loading updated app package /home/miguelito/.config/obsidian/obsidian-1.11.7.asar
+2026-02-06 14:42:34 Checking for update using Github
+2026-02-06 14:42:34 Failed to check for update using Github (net::ERR_NAME_NOT_RESOLVED)
+2026-02-06 14:42:34 Checking for update using obsidian.md
+2026-02-06 14:42:34 Failed to check for update using obsidian.md (net::ERR_NAME_NOT_RESOLVED)
+2026-02-06 20:47:56 Loading updated app package /home/miguelito/.config/obsidian/obsidian-1.11.7.asar
+2026-02-06 20:47:56 Checking for update using Github
+2026-02-06 20:47:57 Success.
+2026-02-06 20:47:57 Latest version is 1.11.7
+2026-02-06 20:47:57 App is up to date.
+2026-02-07 12:31:32 Checking for update using Github
+2026-02-07 12:31:33 Success.
+2026-02-07 12:31:33 Latest version is 1.11.7
+2026-02-07 12:31:33 App is up to date.
+2026-02-08 11:03:24 Loading updated app package /home/miguelito/.config/obsidian/obsidian-1.11.7.asar
+2026-02-08 11:03:24 Checking for update using Github
+2026-02-08 11:03:24 Success.
+2026-02-08 11:03:24 Latest version is 1.11.7
+2026-02-08 11:03:24 App is up to date.
+2026-02-08 15:49:03 Loading updated app package /home/miguelito/.config/obsidian/obsidian-1.11.7.asar
+2026-02-08 15:49:03 Checking for update using Github
+2026-02-08 15:55:27 Checking for update using Github
+2026-02-08 15:55:27 Success.
+2026-02-08 15:55:27 Latest version is 1.11.7
+2026-02-08 15:55:27 App is up to date.
+2026-02-08 17:29:27 Loading updated app package /home/miguelito/.config/obsidian/obsidian-1.11.7.asar
+2026-02-08 17:29:27 Checking for update using Github
+2026-02-08 17:29:28 Success.
+2026-02-08 17:29:28 Latest version is 1.11.7
+2026-02-08 17:29:28 App is up to date.
+2026-02-08 17:34:04 Loading updated app package /home/miguelito/.config/obsidian/obsidian-1.11.7.asar
+2026-02-08 17:34:04 Checking for update using Github
+2026-02-08 17:34:04 Success.
+2026-02-08 17:34:04 Latest version is 1.11.7
+2026-02-08 17:34:04 App is up to date.
+2026-02-08 18:08:43 Loading updated app package /home/miguelito/.config/obsidian/obsidian-1.11.7.asar
+2026-02-08 18:08:43 Checking for update using Github
+2026-02-08 18:08:48 Loading updated app package /home/miguelito/.config/obsidian/obsidian-1.11.7.asar
+2026-02-08 18:08:48 Checking for update using Github
+2026-02-08 18:08:48 Success.
+2026-02-08 18:08:48 Latest version is 1.11.7
+2026-02-08 18:08:48 App is up to date.
+2026-02-08 19:38:07 Loading updated app package /home/miguelito/.config/obsidian/obsidian-1.11.7.asar
+2026-02-08 19:38:07 Checking for update using Github
+2026-02-08 19:38:07 Failed to check for update using Github (net::ERR_INTERNET_DISCONNECTED)
+2026-02-08 19:38:07 Checking for update using obsidian.md
+2026-02-08 19:38:07 Failed to check for update using obsidian.md (net::ERR_INTERNET_DISCONNECTED)
+2026-02-08 19:52:03 Loading updated app package /home/miguelito/.config/obsidian/obsidian-1.11.7.asar
+2026-02-08 19:52:03 Checking for update using Github
+2026-02-08 19:52:04 Success.
+2026-02-08 19:52:04 Latest version is 1.11.7
+2026-02-08 19:52:04 App is up to date.
+2026-02-08 19:52:04 Loading updated app package /home/miguelito/.config/obsidian/obsidian-1.11.7.asar
+2026-02-08 19:52:04 Checking for update using Github
+2026-02-08 20:33:51 Loading updated app package /home/miguelito/.config/obsidian/obsidian-1.11.7.asar
+2026-02-08 20:33:51 Checking for update using Github
+2026-02-08 20:33:51 Success.
+2026-02-08 20:33:51 Latest version is 1.11.7
+2026-02-08 20:33:51 App is up to date.
+2026-02-09 14:55:07 Loading updated app package /home/miguelito/.config/obsidian/obsidian-1.11.7.asar
+2026-02-09 14:55:07 Checking for update using Github
+2026-02-11 10:07:21 Loaded main app package /usr/lib/obsidian/obsidian.asar
+2026-02-11 10:07:21 Checking for update using Github
+2026-02-11 10:07:21 Success.
+2026-02-11 10:07:21 Latest version is 1.11.7
+2026-02-11 10:07:21 App is up to date.
+2026-02-11 11:07:21 Checking for update using Github
+2026-02-11 11:07:21 Success.
+2026-02-11 11:07:21 Latest version is 1.11.7
+2026-02-11 11:07:21 App is up to date.
+2026-02-12 14:20:02 Loaded main app package /usr/lib/obsidian/obsidian.asar
+2026-02-12 14:20:03 Checking for update using Github
+2026-02-12 14:20:03 Failed to check for update using Github (net::ERR_NAME_NOT_RESOLVED)
+2026-02-12 14:20:03 Checking for update using obsidian.md
+2026-02-12 14:20:03 Failed to check for update using obsidian.md (net::ERR_NAME_NOT_RESOLVED)
+2026-02-12 15:20:02 Checking for update using Github
+2026-02-12 15:20:03 Success.
+2026-02-12 15:20:03 Latest version is 1.11.7
+2026-02-12 15:20:03 App is up to date.
+2026-02-13 09:04:38 Checking for update using Github
+2026-02-13 09:04:39 Success.
+2026-02-13 09:04:39 Latest version is 1.11.7
+2026-02-13 09:04:39 App is up to date.
+2026-02-13 09:43:45 Loaded main app package /usr/lib/obsidian/obsidian.asar
+2026-02-13 09:43:45 Checking for update using Github
+2026-02-16 12:03:53 Loaded main app package /usr/lib/obsidian/obsidian.asar
+2026-02-16 12:03:53 Checking for update using Github
+2026-02-16 12:03:54 Success.
+2026-02-16 12:03:54 Latest version is 1.11.7
+2026-02-16 12:03:54 App is up to date.

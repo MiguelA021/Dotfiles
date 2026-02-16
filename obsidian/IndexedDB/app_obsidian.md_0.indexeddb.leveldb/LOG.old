@@ -1,0 +1,6 @@
+2026/02/12-15:20:03.476 29e6 Reusing MANIFEST /home/miguelito/.config/obsidian/IndexedDB/app_obsidian.md_0.indexeddb.leveldb/MANIFEST-000001
+2026/02/12-15:20:03.477 29e6 Recovering log #3
+2026/02/12-15:20:03.509 29e6 Reusing old log /home/miguelito/.config/obsidian/IndexedDB/app_obsidian.md_0.indexeddb.leveldb/000003.log 
+2026/02/12-15:37:27.724 29e6 Level-0 table #5: started
+2026/02/12-15:37:27.740 29e6 Level-0 table #5: 1349362 bytes OK
+2026/02/12-15:37:27.743 29e6 Delete type=0 #3
