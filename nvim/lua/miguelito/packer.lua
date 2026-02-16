@@ -44,6 +44,7 @@ return require('packer').startup(function(use)
 	}
 
 	use{
+		'VonHeikemen/lsp-zero.nvim',
 		requires = {
 			--LSP support
 			{'neovim/nvim-lspconfig'},
