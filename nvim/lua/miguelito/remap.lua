@@ -7,6 +7,8 @@ vim.keymap.set("n", "wq", ":wq <ENTER>")
 
 vim.keymap.set("n", "<leader>w", ":w<ENTER>")
 
+vim.keymap.set("n", "<leader>vs", ":vs<ENTER>")
+
 vim.keymap.set("n", "<leader>q", ":q<ENTER>")
 
 --reformat

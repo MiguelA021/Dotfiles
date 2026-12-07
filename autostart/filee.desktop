@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Filee
+Exec="/opt/filee/Filee" --background
+Terminal=false
+X-GNOME-Autostart-enabled=true

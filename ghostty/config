@@ -21,7 +21,8 @@
 # reloaded while running; some only apply to new windows and others may require
 # a full restart to take effect.
 
-background-opacity = 0.5
+background-opacity = 0.8
+confirm-close-surface = false
 # Config syntax crash course
 # ==========================
 # # The config file consists of simple key-value pairs,

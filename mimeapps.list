@@ -1,7 +1,35 @@
-
 [Default Applications]
 text/html=zen.desktop
 x-scheme-handler/http=zen.desktop
 x-scheme-handler/https=zen.desktop
 x-scheme-handler/about=zen.desktop
 x-scheme-handler/unknown=zen.desktop
+application/pdf=zen.desktop
+text/markdown=obsidian.desktop
+application/vnd.openxmlformats-officedocument.presentationml.presentation=libreoffice-impress.desktop
+application/vnd.openxmlformats-officedocument.wordprocessingml.document=libreoffice-writer.desktop
+application/json=nvim.desktop
+x-scheme-handler/jetbrains=jetbrainsd.desktop
+application/zip=org.gnome.Nautilus.desktop
+image/jpeg=imv.desktop
+image/png=imv.desktop
+text/plain=nvim.desktop
+x-scheme-handler/pttp=CiscoPacketTracerPtsa-9.0.1.desktop
+application/x-pka=CiscoPacketTracer-9.0.1.desktop
+application/x-pkt=CiscoPacketTracer-9.0.1.desktop
+application/x-pkz=CiscoPacketTracer-9.0.1.desktop
+application/x-pksz=CiscoPacketTracer-9.0.1.desktop
+application/epub+zip=calibre-ebook-viewer.desktop
+x-scheme-handler/claude-cli=claude-code-url-handler.desktop
+
+[Added Associations]
+application/pdf=zen.desktop;
+text/markdown=zen.desktop;obsidian.desktop;
+application/vnd.openxmlformats-officedocument.presentationml.presentation=zen.desktop;libreoffice-impress.desktop;
+application/vnd.openxmlformats-officedocument.wordprocessingml.document=libreoffice-writer.desktop;
+application/json=nvim.desktop;
+application/zip=org.gnome.Nautilus.desktop;
+image/jpeg=imv.desktop;
+image/png=imv.desktop;
+text/plain=nvim.desktop;
+application/epub+zip=calibre-ebook-viewer.desktop;

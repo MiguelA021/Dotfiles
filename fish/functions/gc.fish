@@ -1,3 +1,3 @@
 function
-    git commit -m $argv[1]
+    git commit -m "$argv[1]"
 end

@@ -1,4 +1,0 @@
-# This file contains fish universal variable definitions.
-# VERSION: 3.0
-SETUVAR --export --path PATH:/usr/lib/jvm/java\x2d25\x2dopenjdk/bin\x1e/usr/local/bin\x1e/usr/bin
-SETUVAR __fish_initialized:4300

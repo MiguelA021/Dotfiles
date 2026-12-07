@@ -2,7 +2,6 @@ local cmp = require('cmp')
 
 vim.lsp.enable('jdtls')
 
-
 cmp.setup({
      snippet = {
     expand = function(args)
@@ -12,8 +11,7 @@ cmp.setup({
 
   mapping = cmp.mapping.preset.insert({
     ['<TAB>'] = cmp.mapping.confirm({ select = true }),
-    ['<UP>'] = cmp.mapping.select_prev_item(cmp_select),
-    ['<DOWN>'] = cmp.mapping.select_next_item(cmp_select),
+    ['<UP>'] = cmp.mapping.select_prev_item
   }),
 
 
@@ -35,7 +33,7 @@ require('mason').setup({})
 
 require('mason-lspconfig').setup({
 
-    ensure_installed = {'clangd','jdtls'},
+    ensure_installed = {'clangd','jdtls', 'qmlls'},
     handlers = {
         function(server_name)
             require('lspconfig')[server_name].setup({})

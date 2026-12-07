@@ -8,12 +8,14 @@
   "modules-left": [ "group/left1"],
   "modules-center": ["hyprland/window", "custom/music"],
   "modules-right": [
+    "cpu",
+    "memory",
     "bluetooth",
     "group/misc",
     "backlight",
+    "temperature",
     "battery",
-    "clock"
-  ],
+    "clock"],
 
   "group/left1":{
 	"orientation": "inherit",
@@ -25,18 +27,20 @@
     "format": "{icon}",
     "format-icons": {
       "default": "",
-      "1": "1",
-      "2": "2",
-      "3": "3",
-      "4": "4",
-      "5": "5",
-      "6": "6",
-      "7": "7",
-      "8": "8",
-      "9": "9",
-      "10": "0",
+      "1": "I",
+      "2": "II",
+      "3": "III",
+      "4": "IV",
+      "5": "V",
+      "6": "VI",
+      "7": "VII",
+      "8": "VIII",
+      "9": "IX",
+      "10": "X",
       "active": "󱓻"
     },
+
+
     "persistent-workspaces": {
       "1": [],
       "2": [],
@@ -48,13 +52,13 @@
 
   "cpu": {
     "interval": 5,
-    "format": "󰍛 {usage}%    ",
+    "format": "󰍛 {usage}%",
     "max-length": 10
   },
 
   "memory": {
     "interval": 5,
-    "format": "      {}%  ",
+    "format": "{}% ▦ ",
     "max-length": 10,
     "tooltip": true,
     "tooltip-format": "{used:0.1f}GB used"
@@ -63,7 +67,7 @@
   "clock": {
     "format": "{:L%d %H:%M}",
     "format-alt": "{:L%d %B %Y}",
-    "tooltip": false
+    "tooltip": true
   },
 
   "battery": {
@@ -170,6 +174,15 @@
     "icon-size": 12,
     "spacing": 17
   },
+
+  "temperature": {
+  // "thermal-zone": 2,
+  // "hwmon-path": "/sys/class/hwmon/hwmon2/temp1_input",
+  "critical-threshold": 80,
+  // "format-critical": "{temperatureC}°C {icon}",
+  "format": "{temperatureC}°C",
+  "format-icons": ["", "", ""]
+},
 
  "backlight": {
     "device": "intel_backlight",
